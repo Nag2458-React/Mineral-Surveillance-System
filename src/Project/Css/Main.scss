@@ -1,0 +1,139 @@
+$bg-color: #ac0000;
+$bg2:#4e4e4e;
+$clr: #fff;
+$head--color:#6a230b;
+.topbar{
+    background-color:$bg-color;
+    padding:8px;
+    color:$clr;
+}
+.head-part{
+    img{
+        width: 100px;
+    }
+    .h-txt{
+        padding-top:20px;
+        h3{
+            color: $head--color;
+            margin-bottom: 0;
+            font-weight: 700;
+        }
+        p{
+            color:#000;
+            font-weight: 500;
+            margin-bottom: 0;
+        }
+        }
+}
+
+nav{
+    background-color: $bg2;
+    padding:5px;
+    a{
+        text-decoration: none;
+        color:#fff;
+        padding:10px 15px;
+    }
+}
+
+.cctv{
+    img{
+        border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    }
+    h6{
+         border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    }
+}
+
+.inc {
+    
+    padding:20px 12px;
+    text-align: center;
+    margin: 9px 0px;
+    border-radius: 10px;
+    color: #fff;
+    h5{
+        font-weight: 500;
+    }
+    span {
+    font-size: 30px;
+    font-weight: 600;
+}
+}
+.event{
+    margin-top:30px;
+    .table-responsive{
+        overflow: scroll;
+    height: 255px;
+    overflow-x: hidden;
+    }
+ h5{
+        background: #2196F3;
+    padding: 5px;
+    color: #fff;
+    border-radius: 7px;
+    text-align: center;
+}
+thead th{
+    background-color: #555555;
+    color: #fff;
+    text-align: center;
+}
+}
+
+.tracking {
+    margin-top: 30px;
+        padding: 15px;
+    background: #0f1c2d;
+    h5{
+       background-color: #fff;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    color: #000;
+    }
+    form{
+        margin:38px 0px;
+        label{
+            color:#fff;
+        }
+    }
+}
+
+.Footer {
+    padding: 5px;
+    text-align: center;
+    background: #4e4e4e;
+    margin-top: 30px;
+    h3{
+           color: #fff;
+    margin-bottom: 0;
+    font-size: 20px;
+    }
+}
+
+
+.t-count{
+        margin: 25px 0px;
+        color:#fff;
+    text-align: center;
+    b {
+    padding: 6px 12px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+}
+}
+
+.charts {
+    background: #c4c4c45c;
+    padding: 16px;
+    h5 {
+    background: #2196f3;
+    text-align: center;
+    color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+}
+}
