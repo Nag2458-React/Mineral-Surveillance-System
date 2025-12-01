@@ -55,7 +55,7 @@ const Ticker = () => {
       <div className="ticker" ref={tickerRef}>
         <div className="ticker-content">
           {tickers.map((tick, index) => (
-            <a href="#" key={index}>
+            <a key={index}>
               <div className="ticker-item" style={tick.bg}>
                 <span className="left-text">{tick.tickName}</span>
                 <span className="right-text">{tick.count}</span>

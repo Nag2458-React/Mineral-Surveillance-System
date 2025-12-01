@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import {
-  PieChart,
-  Pie,
-  Cell,
+  // PieChart,
+  // Pie,
+  // Cell,
   Tooltip,
   Legend,
   BarChart,
@@ -13,7 +13,7 @@ import {
   CartesianGrid,
 } from "recharts";
 
-const COLORS = ["#0088FE", "#FF8042"];
+// const COLORS = ["#0088FE", "#FF8042"];
 
 const UserCharts = () => {
   const [users, setUsers] = useState([]);
@@ -59,12 +59,12 @@ const UserCharts = () => {
     universityCount[uni] = (universityCount[uni] || 0) + 1;
   });
 
-  const universityData = Object.entries(universityCount).map(
-    ([university, count]) => ({
-      university,
-      count,
-    })
-  );
+  // const universityData = Object.entries(universityCount).map(
+  //   ([university, count]) => ({
+  //     university,
+  //     count,
+  //   })
+  // );
 
   return (
     <div>
