@@ -7,7 +7,9 @@ const Navbar = () => {
   return (
     <>
       <div className="topbar">
-        <div className="container-fluid">topbar</div>
+        <div className="container-fluid text-right">
+          <Link to="/login">Login</Link>
+        </div>
       </div>
       <div className="container-fluid">
         <div className="row head-part">
@@ -49,5 +51,3 @@ const Navbar = () => {
 };
 
 export default Navbar;
-
-

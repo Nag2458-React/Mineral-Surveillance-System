@@ -6,6 +6,21 @@ $head--color:#6a230b;
     background-color:$bg-color;
     padding:8px;
     color:$clr;
+    text-align: right;
+    a{
+            text-decoration: none;
+    color: #fff;
+    background: #e73b74;
+    padding: 10px;
+
+    }
+    
+}
+.login {
+    width: 30%;
+    margin: auto;
+    border: 1px solid #ccc;
+    padding: 20px;
 }
 .head-part{
     img{
