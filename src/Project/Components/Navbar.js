@@ -42,6 +42,7 @@ const Navbar = () => {
           <Link to="/props">Govt Tender Data </Link>
           <Link to="/props">Municipal Building Permission </Link>
           <Link to="/props">Human Resource Deployment </Link>
+   <Link to="/props">Login </Link>
         </div>
       </nav>
     </>
@@ -49,3 +50,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
