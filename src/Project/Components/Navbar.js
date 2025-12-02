@@ -1,14 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import img1 from "../images/tglogo1.png";
-import img2 from "../images/cm.png";
+// import img2 from "../images/cm.png";
 
 const Navbar = () => {
   return (
     <>
       <div className="topbar">
         <div className="container-fluid text-right">
-          <Link to="/login">Login</Link>
+          <Link to="/register">Signup</Link>
         </div>
       </div>
       <div className="container-fluid">
@@ -17,10 +17,10 @@ const Navbar = () => {
             <img src={img1} alt="img1" />
             <div className="h-txt">
               <h3>Mineral Surveillance System (MSS)</h3>
-              <p>Government Of Telangana</p>
+              <p>Department of Mines and Geology, Govt. Telangana</p>
             </div>
           </div>
-          <div className="col-md-6 " style={{ textAlign: "right" }}>
+          {/* <div className="col-md-6 " style={{ textAlign: "right" }}>
             <div className="d-flex">
               <img src={img2} alt="img2" />
               <div className="h-txt2">
@@ -30,7 +30,7 @@ const Navbar = () => {
                 <p>Government Of Telangana</p>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
       <nav>

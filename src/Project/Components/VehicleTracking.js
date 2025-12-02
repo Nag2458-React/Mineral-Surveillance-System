@@ -58,13 +58,13 @@ const VehicleTracking = () => {
           <div className="row">
             {/* Country */}
             <div className="col-md-3">
-              <label>Country</label>
+              <label> Country</label>
               <select
                 className="form-control form-select"
                 value={selectedCountry}
                 onChange={(e) => setSelectedCountry(e.target.value)}
               >
-                <option value="">Select</option>
+                <option value="">Select Country</option>
                 {[...new Set(users.map((u) => u.address.country))].map(
                   (c, i) => (
                     <option key={i}>{c}</option>
@@ -75,13 +75,13 @@ const VehicleTracking = () => {
 
             {/* University */}
             <div className="col-md-3">
-              <label>University</label>
+              <label> University</label>
               <select
                 className="form-control form-select"
                 value={selectedUniversity}
                 onChange={(e) => setSelectedUniversity(e.target.value)}
               >
-                <option value="">Select</option>
+                <option value="">Select University</option>
                 {[...new Set(users.map((u) => u.university))].map((c, i) => (
                   <option key={i}>{c}</option>
                 ))}
@@ -96,7 +96,7 @@ const VehicleTracking = () => {
                 value={selectedGender}
                 onChange={(e) => setSelectedGender(e.target.value)}
               >
-                <option value="">Select</option>
+                <option value="">Select Gender</option>
                 <option>male</option>
                 <option>female</option>
               </select>

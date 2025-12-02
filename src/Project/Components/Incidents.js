@@ -6,25 +6,25 @@ const Incidents = () => {
       name: "Incidents (30d)",
       val: 24,
       avg: "Trend: ↑12% vs prev month",
-      bg: { backgroundColor: "#00BCD4" },
+      bg: { backgroundColor: "#3b82f6" },
     },
     {
       name: "Avg Response Time",
       val: "18 min",
       avg: "SLA 20m",
-      bg: { backgroundColor: "rgb(156 100 255)" },
+      bg: { backgroundColor: "#059669" },
     },
     {
       name: "Inspections Completed",
       val: 142,
       avg: "Backlog: 8",
-      bg: { backgroundColor: "#E91E63" },
+      bg: { backgroundColor: "#d97706" },
     },
     {
       name: "PPE Compliance Rate",
       val: "96%",
       avg: "Target: 100%",
-      bg: { backgroundColor: "#e58900" },
+      bg: { backgroundColor: "#dc2626" },
     },
   ];
   return (

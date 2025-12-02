@@ -7,7 +7,7 @@ const LiveCamera = () => {
       img: CC1,
       name: "PIT",
       bg: {
-        backgroundColor: "#ac0000",
+        backgroundColor: "rgb(95 73 209)",
         color: "#fff",
         textAlign: "center",
         padding: "7px",
@@ -17,7 +17,7 @@ const LiveCamera = () => {
       img: CC2,
       name: "Haul Road",
       bg: {
-        backgroundColor: "#ac0000",
+        backgroundColor: "rgb(95 73 209)",
         color: "#fff",
         textAlign: "center",
         padding: "7px",
